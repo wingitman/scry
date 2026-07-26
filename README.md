@@ -201,4 +201,11 @@ prompts/user.md
 ## Safety
 
 Website security checks are passive by default. Project run commands are not executed unless the generated script is run with `SCRY_ALLOW_RUN=1`, and even then they are wrapped in a timeout.
-# scry
+## Support
+<a href='https://ko-fi.com/W7W21WP5L7' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi4.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
+Copyright (c) 2026 [delbysoft](https://github.com/wingitman)
